@@ -1,5 +1,7 @@
 <div align="center">
-
+DISCLAIMER: This project was singularly curated via Claude Code.
+</div>
+<div align="center">
 <img src="docs/images/banner.jpg" alt="The word CRYCER in silver and gold letters floating over a turquoise sea under a starry violet sky, with a row of glass spheres, ray traced in Crycer" width="880">
 
 # Crycer
